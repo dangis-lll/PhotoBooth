@@ -1,0 +1,11 @@
+{
+  "camera_wrapper_url": "http://localhost:8765",
+  "shots_per_session": 4,
+  "countdown_seconds": 3,
+  "default_template": "2x2",
+  "output_dir": "output",
+  "printer_name": null,
+  "fullscreen": true,
+  "window_width": 1080,
+  "window_height": 1920
+}
